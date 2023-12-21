@@ -12,7 +12,7 @@
 ## 区域排重法确定雷点或者安全区
 <br><img width="541" alt="WeChatWorkScreenshot_f537ed54-e87c-433f-a42d-9ff0f194ec7a" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/cd7aa2d5-f9b4-4d4a-8388-ea74d843fbef">
 <br>如上图所示，3周围已经有两个雷了，还差一个，下面的2已经有1个雷了，还差一个，那么3的左边两个和2的左边的上两个，会有一个雷，那么2下面的3个一定是安全区。
-<img width="325" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/b39294dd-0bff-4dc2-8f45-7f922b0f6f3c">
+https://github.com/JiinGalaxy/minesweeper/wiki<img width="325" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/b39294dd-0bff-4dc2-8f45-7f922b0f6f3c">
 
 <br>相反，
 <br><img width="204" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/d0467f17-b5c7-4d61-a530-844202f029e9">

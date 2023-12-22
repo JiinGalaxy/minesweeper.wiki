@@ -33,6 +33,6 @@
 <br>下面的1周围又不会再有其他的雷，所以第一个2的旁边也是雷，标记后，可以放心点开上下两个1。
 <br>![image](https://github.com/JiinGalaxy/minesweeper/assets/58282996/be2e6b8d-c17b-4e14-a904-0f0ad8bc7cb0)
 <br>2. 如下图，红框内的顶层112，2的旁边一定不是雷，2的右上与右下都是雷
-![image](https://github.com/JiinGalaxy/minesweeper/assets/58282996/03b535cd-ecff-4bc2-868f-52e4ac15a913)
+<br>![image](https://github.com/JiinGalaxy/minesweeper/assets/58282996/03b535cd-ecff-4bc2-868f-52e4ac15a913)
 
 

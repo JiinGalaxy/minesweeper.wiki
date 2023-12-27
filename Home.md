@@ -34,5 +34,17 @@
 <br>![image](https://github.com/JiinGalaxy/minesweeper/assets/58282996/be2e6b8d-c17b-4e14-a904-0f0ad8bc7cb0)
 <br>2. 如下图，红框内的顶层112，2的旁边一定不是雷，2的右上与右下都是雷
 <br>![image](https://github.com/JiinGalaxy/minesweeper/assets/58282996/03b535cd-ecff-4bc2-868f-52e4ac15a913)
+<br>3. 如下两张图，4的右边会有两个雷，而4上边的2只会有一个雷，那么4的右下一定是雷，所以4下面的3的右边和右下一定不是雷。
+<img width="394" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/9c725ad9-6b1b-4c4f-a48d-e8ce1548bd14">
+<img width="352" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/56e46920-3381-4b3f-9c72-2a03c90301aa">
+
+## 3，假设枚举
+<br>1. 如下图，右边的3的周围有一颗雷，如果这个3的下面是雷，那么左边的3，的下面和左边不会有雷，不满足4的条件，因此右边的3下面一定不是雷。
+<img width="354" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/b69bb82d-8022-4931-bf88-b20171e4fd36">
+<img width="371" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/cb6f0092-7951-4d8a-b439-7ba88bc8eb2a">
+<br>随后，右边3的左下和右下一定是雷，标记后可以点左边的3，展开左下，从而定位4的最后一颗雷在左下，同时4左边的两个2的条件也满足，可以继续展开。
+<img width="304" alt="image" src="https://github.com/JiinGalaxy/minesweeper/assets/58282996/65b04d29-5d6f-4688-89e1-30a4d57b726a">
+
+
 
 
